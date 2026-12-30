@@ -6,6 +6,11 @@
 
 A full-stack Spotify Desktop Web Player clone built with **FastAPI**, **React + TypeScript (Vite)**, **Supabase** (PostgreSQL with Row-Level Security, Auth, Realtime), and legal streaming catalogs (**Audius** primary + **Jamendo** fallback), featuring a **Live Synchronized Jam Room** as the bonus feature.
 
+## Live Deployment & Repository
+- **Live Web App (Frontend):** [https://spotify-clone-scd-project.vercel.app](https://spotify-clone-scd-project.vercel.app)
+- **Live API Health Check (Backend):** [https://spotify-clone-scd-project-backend.vercel.app/api/v1/health](https://spotify-clone-scd-project-backend.vercel.app/api/v1/health)
+- **GitHub Repository:** [https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-](https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-)
+
 ## Key Features
 - **Authentic 3-Panel Spotify Desktop Web Player UI:** Dark `#000000`/`#121212` 3-panel layout with Global Top Bar (Home, pill Search, Browse, Jam Room, Profile), Left "Your Library" sidebar (`+ Create`, `Recents`/`A–Z` sort, Liked Songs, Playlists, Followed Artists), toggleable Right "Now Playing View" with Credits & Next in Queue, Home filter pills & Popular Artists shelf, full-bleed Playlist/Artist Hero Banners, inline Playlist song finder, and 4-column Spotify footer.
 - **Dual-`<audio>` Engine & Queue Management:** Gapless preloading, working repeat-one / repeat-all loop handling, deduplicated playback queue (`PlaybackQueueADT`), Smart Autoqueue radio fallback, keyboard shortcuts, and inline track context menus.
@@ -60,12 +65,12 @@ backend\.venv\Scripts\python.exe .agents/skills/quality-gate/scripts/run_quality
 ## Free Cloud Deployment — Zero Credit Card (Vercel + Supabase)
 Deploy both the FastAPI backend and React/Vite frontend on **Vercel Hobby ($0, no credit card required)** connected to your live **Supabase Free Tier** database:
 
-1. **Backend Project on Vercel (Root Directory: `.`):** Import your GitHub repo on Vercel with Root Directory left as the repository root (auto-uses [`vercel.json`](vercel.json), [`api/index.py`](api/index.py), and [`requirements.txt`](requirements.txt)). Add environment variables: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_JWT_SECRET`, `ALLOWED_ORIGINS`, `APP_ENV=production`, `LOG_LEVEL=INFO`, and optional `JAMENDO_CLIENT_ID`.
+1. **Backend Project on Vercel (Root Directory: `.`):** Import your GitHub repo on Vercel with Root Directory left as the repository root (auto-uses [`main.py`](main.py), [`requirements.txt`](requirements.txt), and [`.vercelignore`](.vercelignore)). Add environment variables: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_JWT_SECRET`, `ALLOWED_ORIGINS`, `APP_ENV=production`, `LOG_LEVEL=INFO`, and optional `JAMENDO_CLIENT_ID`.
 2. **Frontend Project on Vercel (Root Directory: `frontend`):** Import the same GitHub repo a second time on Vercel with **Root Directory** set to `frontend` (auto-uses [`frontend/vercel.json`](frontend/vercel.json)). Add `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_API_BASE_URL` pointing to your backend Vercel URL + `/api/v1`.
 3. **CORS & Auth Redirects:** Set your backend Vercel project's `ALLOWED_ORIGINS` and Supabase's **Authentication -> URL Configuration** (`Site URL` + `Redirect URLs`) to your live frontend Vercel URL.
 
 ## Repository Structure & Submission Deliverables
-- `api/index.py`, `vercel.json`, `requirements.txt` — Zero-card Vercel Python Serverless entrypoint & config for FastAPI.
+- `main.py`, `requirements.txt`, `.vercelignore` — Zero-card Vercel FastAPI preset entrypoint & config.
 - `backend/` — Layered FastAPI app (`routers/`, `services/`, `repositories/`, `domain/`, `schemas/`, `core/`), SQL migrations, and `tests/`.
 - `frontend/` — Strict TypeScript React/Vite app (`pages/`, `components/`, `hooks/`, `stores/`, `services/`, `types/`) and `vercel.json`.
 - `tools/` — Concurrent catalog seeder & utility scripts.
