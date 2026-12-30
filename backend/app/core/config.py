@@ -44,6 +44,18 @@ class Settings(BaseSettings):
     rate_limit_per_minute: int = Field(default=120, ge=1, le=10000)
     jwks_cache_ttl_sec: int = Field(default=300, ge=10, le=86400)
 
+    @field_validator("rate_limit_per_minute", mode="before")
+    @classmethod
+    def default_rate_limit(cls, raw: object) -> object:
+        """Use 120 when RATE_LIMIT_PER_MINUTE is unset or blank."""
+        return 120 if raw is None or str(raw).strip() == "" else raw
+
+    @field_validator("jwks_cache_ttl_sec", mode="before")
+    @classmethod
+    def default_jwks_ttl(cls, raw: object) -> object:
+        """Use 300 when JWKS_CACHE_TTL_SEC is unset or blank."""
+        return 300 if raw is None or str(raw).strip() == "" else raw
+
     @field_validator("supabase_url", mode="before")
     @classmethod
     def normalize_supabase_url(cls, raw: object) -> str:
