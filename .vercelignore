@@ -1,0 +1,14 @@
+frontend/
+docs/
+tools/
+.agents/
+backend/.venv/
+backend/tests/
+Screenshots from pixlpin for reference of spotify/
+*.zip
+*.docx
+*.pdf
+.env
+.env.*
+__pycache__/
+.mypy_cache/

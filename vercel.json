@@ -4,11 +4,5 @@
       "source": "/(.*)",
       "destination": "/api/index.py"
     }
-  ],
-  "functions": {
-    "api/index.py": {
-      "maxDuration": 30,
-      "excludeFiles": "{frontend/**,docs/**,backend/tests/**,tools/**,.agents/**}"
-    }
-  }
+  ]
 }
