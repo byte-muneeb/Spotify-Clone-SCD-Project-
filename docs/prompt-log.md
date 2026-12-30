@@ -361,7 +361,7 @@
 - **Artifacts Created / Modified:**
   - Backend: `backend/app/repositories/supabase_client.py` (`83` lines), `backend/app/repositories/jam_room_repo.py` (`99` lines)
   - Frontend: `frontend/src/hooks/useDualAudioEngine.ts` (`94` lines), `frontend/src/stores/queueStore.ts` (`97` lines), `frontend/src/pages/AuthPage.tsx` (`93` lines), `frontend/src/types/jam.ts` (`49` lines), `frontend/src/components/JamParticipantsList.tsx` (`89` lines), `frontend/src/hooks/useJamRealtime.ts` (`82` lines), `frontend/src/pages/JamRoomPage.tsx` (`98` lines), `frontend/src/services/apiClient.ts` (`63` lines), `frontend/src/stores/libraryStore.ts` (`47` lines), `frontend/src/hooks/useQuickLibraryState.ts` (`15` lines)
-  - Cleanup & Docs: `.gitignore`, `docs/prompt-log.md`, `CSE301_Prompt_Engineering_Report.docx`, `CSE301_Prompt_Engineering_Report.pdf`
+  - Cleanup, Deployment & Docs: `api/index.py`, `vercel.json`, `requirements.txt` (zero-card Vercel FastAPI deployment replacing `render.yaml`), `.gitignore`, `README.md`, `AGENTS.md`, `docs/prompt-log.md`, `CSE301_Prompt_Engineering_Report.docx`, `CSE301_Prompt_Engineering_Report.pdf`
   - Unmodified Quality Report: `docs/reports/static-analysis/20261230-153241_spotify-final-p018.txt`
 - **Quality Gate Result:**
   - `run_quality_gate.py --save-report spotify-final-p018`: **PASS** (exit code `0`) — `check_limits` (`140/140` PASS), `flake8` (`0`), `pylint` (PASS), `mypy --strict` (`0`), `bandit` (`0`), `unittest` (`115/115` OK), `frontend_typecheck` (`0`), `frontend_lint` (`0`).

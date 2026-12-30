@@ -57,15 +57,17 @@ Open the local Vite dev server on port `5173`.
 backend\.venv\Scripts\python.exe .agents/skills/quality-gate/scripts/run_quality_gate.py --save-report <tag>
 ```
 
-## Free Cloud Deployment (Supabase + Render + Vercel)
-1. **Backend on Render (Free Tier):** Connect your GitHub repo via **New + -> Blueprint** (auto-reads [`render.yaml`](render.yaml)) and set the 6 `sync: false` environment variables (`SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_JWT_SECRET`, `JAMENDO_CLIENT_ID`, `ALLOWED_ORIGINS`).
-2. **Frontend on Vercel (Free Tier):** Import the same repo with **Root Directory** set to `frontend` (auto-reads [`frontend/vercel.json`](frontend/vercel.json)) and set `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_API_BASE_URL` pointing to your Render service `/api/v1` URL.
-3. **CORS & Auth Redirects:** Set Render's `ALLOWED_ORIGINS` and Supabase's **Authentication -> URL Configuration** (`Site URL` + `Redirect URLs`) to your live Vercel frontend URL.
+## Free Cloud Deployment — Zero Credit Card (Vercel + Supabase)
+Deploy both the FastAPI backend and React/Vite frontend on **Vercel Hobby ($0, no credit card required)** connected to your live **Supabase Free Tier** database:
+
+1. **Backend Project on Vercel (Root Directory: `.`):** Import your GitHub repo on Vercel with Root Directory left as the repository root (auto-uses [`vercel.json`](vercel.json), [`api/index.py`](api/index.py), and [`requirements.txt`](requirements.txt)). Add environment variables: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_JWT_SECRET`, `ALLOWED_ORIGINS`, `APP_ENV=production`, `LOG_LEVEL=INFO`, and optional `JAMENDO_CLIENT_ID`.
+2. **Frontend Project on Vercel (Root Directory: `frontend`):** Import the same GitHub repo a second time on Vercel with **Root Directory** set to `frontend` (auto-uses [`frontend/vercel.json`](frontend/vercel.json)). Add `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_API_BASE_URL` pointing to your backend Vercel URL + `/api/v1`.
+3. **CORS & Auth Redirects:** Set your backend Vercel project's `ALLOWED_ORIGINS` and Supabase's **Authentication -> URL Configuration** (`Site URL` + `Redirect URLs`) to your live frontend Vercel URL.
 
 ## Repository Structure & Submission Deliverables
+- `api/index.py`, `vercel.json`, `requirements.txt` — Zero-card Vercel Python Serverless entrypoint & config for FastAPI.
 - `backend/` — Layered FastAPI app (`routers/`, `services/`, `repositories/`, `domain/`, `schemas/`, `core/`), SQL migrations, and `tests/`.
 - `frontend/` — Strict TypeScript React/Vite app (`pages/`, `components/`, `hooks/`, `stores/`, `services/`, `types/`) and `vercel.json`.
 - `tools/` — Concurrent catalog seeder & utility scripts.
 - `docs/` — Requirements (`requirements/`), sprint blueprints (`plans/`), UML diagrams (`architecture/`), prompt log (`prompt-log.md`), static analysis reports (`reports/static-analysis/`), and E2E UI screenshots (`reports/screenshots/`).
 - `CSE301_Prompt_Engineering_Report.docx` & `CSE301_Prompt_Engineering_Report.pdf` — Complete CSE-301 Prompt Engineering & Verification Report.
-- `render.yaml` — One-click Render Free Tier Blueprint for FastAPI.
