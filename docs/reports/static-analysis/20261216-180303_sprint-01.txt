@@ -1,0 +1,141 @@
+CSE-301 QUALITY GATE REPORT
+Timestamp: 2026-12-16 18:03:03
+Feature: sprint-01
+========================================================================
+[PASS] check_limits (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\.agents\skills\quality-gate\scripts\check_limits.py
+File                                           | Lines | Limit | Status
+-----------------------------------------------------------------------
+backend/app/__init__.py                        |     1 |   100 | PASS
+backend/app/core/__init__.py                   |     1 |   100 | PASS
+backend/app/core/config.py                     |    72 |   100 | PASS
+backend/app/core/dependencies.py               |    88 |   100 | PASS
+backend/app/core/exceptions.py                 |    80 |   100 | PASS
+backend/app/core/jwt_verifier.py               |    96 |   100 | PASS
+backend/app/core/lockout.py                    |    82 |   100 | PASS
+backend/app/core/logging_config.py             |    66 |   100 | PASS
+backend/app/core/middleware.py                 |    89 |   100 | PASS
+backend/app/core/provider_exceptions.py        |    58 |   100 | PASS
+backend/app/core/rate_limiter.py               |    61 |   100 | PASS
+backend/app/core/url_validator.py              |    76 |   100 | PASS
+backend/app/main.py                            |    49 |   100 | PASS
+backend/app/repositories/__init__.py           |     1 |   100 | PASS
+backend/app/repositories/profile_repository.py |    95 |   100 | PASS
+backend/app/repositories/supabase_client.py    |    60 |   100 | PASS
+backend/app/routers/__init__.py                |     1 |   100 | PASS
+backend/app/routers/health_auth_profile.py     |    94 |   100 | PASS
+backend/app/schemas/__init__.py                |     1 |   100 | PASS
+backend/app/schemas/common.py                  |    28 |   100 | PASS
+backend/app/schemas/profile.py                 |    60 |   100 | PASS
+-----------------------------------------------------------------------
+Checked 21 file(s): 21 passed, 0 failed.
+------------------------------------------------------------------------
+[PASS] flake8 (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m flake8 --config D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.flake8 D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app
+(no output)
+------------------------------------------------------------------------
+[PASS] pylint (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m pylint --rcfile D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml --fail-under=9.0 D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\config.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\dependencies.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\exceptions.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\jwt_verifier.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\lockout.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\logging_config.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\middleware.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\provider_exceptions.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\rate_limiter.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\url_validator.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\main.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\profile_repository.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\supabase_client.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\health_auth_profile.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\common.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\profile.py
+
+------------------------------------
+Your code has been rated at 10.00/10
+------------------------------------------------------------------------
+[PASS] mypy (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m mypy --config-file D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app
+Success: no issues found in 21 source files
+------------------------------------------------------------------------
+[PASS] bandit (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m bandit -c D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml -r D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app -f txt
+Run started:2026-12-16 13:02:58.249380+00:00
+
+Test results:
+	No issues identified.
+
+Code scanned:
+	Total lines of code: 917
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+Files skipped (0):
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	using config: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml
+[main]	INFO	running on Python 3.15.2
+------------------------------------------------------------------------
+[PASS] unittest (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m unittest discover -s D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\tests -v
+D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_auth_lockout_endpoints_block_after_five_failures (integration.test_profile_api.TestProfileAndAuthApi.test_auth_lockout_endpoints_block_after_five_failures)
+Five failed logins lock subsequent /auth/precheck with 429. ... ok
+test_get_profile_forwards_caller_jwt_never_service_role (integration.test_profile_api.TestProfileAndAuthApi.test_get_profile_forwards_caller_jwt_never_service_role)
+GET /api/v1/profile calls factory.for_user(raw_jwt) only. ... ok
+test_patch_profile_rejects_extra_user_id_and_bad_avatar_url (integration.test_profile_api.TestProfileAndAuthApi.test_patch_profile_rejects_extra_user_id_and_bad_avatar_url)
+Client-supplied user_id or non-allowlisted avatar_url fails 422. ... ok
+test_patch_profile_updates_with_allowlisted_avatar (integration.test_profile_api.TestProfileAndAuthApi.test_patch_profile_updates_with_allowlisted_avatar)
+Valid PATCH /api/v1/profile updates via user-scoped RLS client. ... ok
+test_profile_requires_bearer_token (integration.test_profile_api.TestProfileAndAuthApi.test_profile_requires_bearer_token)
+Unauthenticated GET /api/v1/profile returns 401 + sec headers. ... ok
+test_jwks_client_is_cached_across_verifier_instances (unit.test_auth_jwt.TestJwtVerifier.test_jwks_client_is_cached_across_verifier_instances)
+Per-request JwtVerifier instances share cached PyJWKClient. ... ok
+test_rejects_expired_wrong_aud_wrong_iss_and_tampered_tokens (unit.test_auth_jwt.TestJwtVerifier.test_rejects_expired_wrong_aud_wrong_iss_and_tampered_tokens)
+Invalid signature, expired exp, bad aud/iss, and alg=none fail. ... ok
+test_verify_valid_hs256_fallback_token (unit.test_auth_jwt.TestJwtVerifier.test_verify_valid_hs256_fallback_token)
+Valid legacy HS256 token resolves via SUPABASE_JWT_SECRET. ... ok
+test_verify_valid_rs256_jwks_token (unit.test_auth_jwt.TestJwtVerifier.test_verify_valid_rs256_jwks_token)
+Valid asymmetric RS256 token resolves via mocked PyJWKClient. ... ok
+test_configure_logging_is_idempotent (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_configure_logging_is_idempotent)
+Calling configure_logging twice does not duplicate handlers. ... ok
+test_exception_chaining_preserves_cause (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_exception_chaining_preserves_cause)
+Explicit raise ... from exc preserves __cause__. ... ok
+test_exception_status_codes_and_inheritance (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_exception_status_codes_and_inheritance)
+All subclasses inherit SpotifyAppError with exact HTTP statuses. ... ok
+test_redacting_formatter_masks_tokens_jwts_and_keys (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_redacting_formatter_masks_tokens_jwts_and_keys)
+Bearer tokens, raw JWTs, passwords, and API keys are masked. ... ok
+test_health_endpoints_return_200_and_security_headers (unit.test_health_and_config.TestHealthAndConfig.test_health_endpoints_return_200_and_security_headers)
+Both /health and /api/v1/health return 200 with security headers. ... ok
+test_settings_filters_wildcard_origin_and_builds_urls (unit.test_health_and_config.TestHealthAndConfig.test_settings_filters_wildcard_origin_and_builds_urls)
+Wildcard origins are dropped and issuer/JWKS URLs normalize. ... ok
+test_strict_schema_forbids_extra_fields (unit.test_health_and_config.TestHealthAndConfig.test_strict_schema_forbids_extra_fields)
+StrictSchema rejects unknown keys and strips whitespace. ... ok
+test_build_key_normalizes_email_and_ip (unit.test_lockout.TestLoginLockoutTracker.test_build_key_normalizes_email_and_ip)
+Key normalizes email case and trims whitespace. ... ok
+test_locks_after_five_failures_and_expires_after_15_min (unit.test_lockout.TestLoginLockoutTracker.test_locks_after_five_failures_and_expires_after_15_min)
+Fifth consecutive failure locks key for 900 seconds. ... ok
+test_reset_clears_lockout_and_isolates_other_keys (unit.test_lockout.TestLoginLockoutTracker.test_reset_clears_lockout_and_isolates_other_keys)
+Reset clears failure state; distinct keys stay independent. ... ok
+test_allows_within_limit_and_blocks_at_threshold (unit.test_rate_limiter.TestRateLimiter.test_allows_within_limit_and_blocks_at_threshold)
+Requests up to limit succeed; next raises RateLimitError 429. ... ok
+test_thread_safety_under_concurrent_workers (unit.test_rate_limiter.TestRateLimiter.test_thread_safety_under_concurrent_workers)
+Exactly N requests pass under concurrent ThreadPoolExecutor load. ... ok
+test_window_expiration_and_key_isolation (unit.test_rate_limiter.TestRateLimiter.test_window_expiration_and_key_isolation)
+Expired window allows new requests; keys are isolated. ... ok
+test_accepts_allowlisted_https_urls (unit.test_url_validator.TestUrlValidator.test_accepts_allowlisted_https_urls)
+Allowlisted Audius, Jamendo, and Supabase HTTPS URLs pass. ... ok
+test_rejects_non_https_and_malformed_urls (unit.test_url_validator.TestUrlValidator.test_rejects_non_https_and_malformed_urls)
+HTTP, file, javascript, empty, userinfo, and custom ports fail. ... ok
+test_rejects_private_loopback_and_metadata_ips (unit.test_url_validator.TestUrlValidator.test_rejects_private_loopback_and_metadata_ips)
+Private, loopback, link-local, and localhost hosts are blocked. ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.659s
+
+OK
+------------------------------------------------------------------------
+[SKIPPED] frontend (exit_code=N/A)
+Command: (skipped)
+frontend/node_modules or frontend/src TS files not present.
+------------------------------------------------------------------------

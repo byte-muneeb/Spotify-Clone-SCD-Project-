@@ -1,0 +1,443 @@
+CSE-301 QUALITY GATE REPORT
+Timestamp: 2026-12-20 17:02:23
+Feature: sprint-06-final
+========================================================================
+[PASS] check_limits (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\.agents\skills\quality-gate\scripts\check_limits.py
+File                                             | Lines | Limit | Status
+-------------------------------------------------------------------------
+backend/app/__init__.py                          |     1 |   100 | PASS
+backend/app/core/__init__.py                     |     1 |   100 | PASS
+backend/app/core/config.py                       |    75 |   100 | PASS
+backend/app/core/dependencies.py                 |    99 |   100 | PASS
+backend/app/core/exceptions.py                   |    80 |   100 | PASS
+backend/app/core/jwt_verifier.py                 |    96 |   100 | PASS
+backend/app/core/lockout.py                      |    82 |   100 | PASS
+backend/app/core/logging_config.py               |    66 |   100 | PASS
+backend/app/core/middleware.py                   |    89 |   100 | PASS
+backend/app/core/provider_exceptions.py          |    58 |   100 | PASS
+backend/app/core/rate_limiter.py                 |    61 |   100 | PASS
+backend/app/core/retry_helper.py                 |    67 |   100 | PASS
+backend/app/core/service_providers.py            |    74 |   100 | PASS
+backend/app/core/url_validator.py                |    96 |   100 | PASS
+backend/app/domain/__init__.py                   |     1 |   100 | PASS
+backend/app/domain/fp_models.py                  |    52 |   100 | PASS
+backend/app/domain/fp_pipelines.py               |    95 |   100 | PASS
+backend/app/domain/jam_rbac.py                   |    82 |   100 | PASS
+backend/app/domain/music_provider.py             |    49 |   100 | PASS
+backend/app/domain/playback_queue_adt.py         |    59 |   100 | PASS
+backend/app/domain/playlist_ops.py               |    44 |   100 | PASS
+backend/app/domain/provider_mapper.py            |    99 |   100 | PASS
+backend/app/domain/similarity_worker.py          |    54 |   100 | PASS
+backend/app/domain/stats_calculator.py           |    44 |   100 | PASS
+backend/app/domain/track_entity.py               |    98 |   100 | PASS
+backend/app/domain/undo_redo_adt.py              |    76 |   100 | PASS
+backend/app/main.py                              |    71 |   100 | PASS
+backend/app/repositories/__init__.py             |     1 |   100 | PASS
+backend/app/repositories/catalog_queries.py      |    94 |   100 | PASS
+backend/app/repositories/history_repository.py   |    63 |   100 | PASS
+backend/app/repositories/jam_queue_repo.py       |    81 |   100 | PASS
+backend/app/repositories/jam_room_repo.py        |   100 |   100 | PASS
+backend/app/repositories/library_repository.py   |    95 |   100 | PASS
+backend/app/repositories/playlist_repository.py  |   100 |   100 | PASS
+backend/app/repositories/profile_repository.py   |    95 |   100 | PASS
+backend/app/repositories/query_utils.py          |    45 |   100 | PASS
+backend/app/repositories/search_history_repo.py  |    73 |   100 | PASS
+backend/app/repositories/supabase_client.py      |    51 |   100 | PASS
+backend/app/repositories/track_repository.py     |    95 |   100 | PASS
+backend/app/routers/__init__.py                  |     1 |   100 | PASS
+backend/app/routers/discovery.py                 |    96 |   100 | PASS
+backend/app/routers/health_auth_profile.py       |    94 |   100 | PASS
+backend/app/routers/jam_queue.py                 |    85 |   100 | PASS
+backend/app/routers/jam_rooms.py                 |    98 |   100 | PASS
+backend/app/routers/library.py                   |    88 |   100 | PASS
+backend/app/routers/playlists.py                 |   100 |   100 | PASS
+backend/app/routers/search.py                    |    96 |   100 | PASS
+backend/app/routers/wiring.py                    |    59 |   100 | PASS
+backend/app/schemas/__init__.py                  |     1 |   100 | PASS
+backend/app/schemas/common.py                    |    28 |   100 | PASS
+backend/app/schemas/discovery.py                 |    70 |   100 | PASS
+backend/app/schemas/jam.py                       |    72 |   100 | PASS
+backend/app/schemas/library.py                   |    76 |   100 | PASS
+backend/app/schemas/profile.py                   |    60 |   100 | PASS
+backend/app/schemas/search.py                    |    46 |   100 | PASS
+backend/app/schemas/track.py                     |    39 |   100 | PASS
+backend/app/services/__init__.py                 |     1 |   100 | PASS
+backend/app/services/audius_provider.py          |    97 |   100 | PASS
+backend/app/services/catalog_facade.py           |    99 |   100 | PASS
+backend/app/services/jam_handoff.py              |    68 |   100 | PASS
+backend/app/services/jam_queue_service.py        |    97 |   100 | PASS
+backend/app/services/jam_room_service.py         |    99 |   100 | PASS
+backend/app/services/jamendo_provider.py         |    99 |   100 | PASS
+backend/app/services/library_service.py          |    61 |   100 | PASS
+backend/app/services/play_event_buffer.py        |    98 |   100 | PASS
+backend/app/services/playlist_service.py         |    99 |   100 | PASS
+backend/app/services/recommendation_service.py   |    72 |   100 | PASS
+backend/app/services/resilient_provider.py       |    85 |   100 | PASS
+backend/app/services/search_service.py           |    99 |   100 | PASS
+backend/app/services/seed_service.py             |   100 |   100 | PASS
+frontend/src/App.tsx                             |    58 |   100 | PASS
+frontend/src/components/AppShell.tsx             |    21 |   100 | PASS
+frontend/src/components/ConfirmModal.tsx         |    36 |   100 | PASS
+frontend/src/components/CreatePlaylistModal.tsx  |    85 |   100 | PASS
+frontend/src/components/JamParticipantsList.tsx  |    89 |   100 | PASS
+frontend/src/components/JamQueuePanel.tsx        |    99 |   100 | PASS
+frontend/src/components/JamReactionOverlay.tsx   |    55 |   100 | PASS
+frontend/src/components/JamRoomHeader.tsx        |    29 |   100 | PASS
+frontend/src/components/JamSyncPlayer.tsx        |    63 |   100 | PASS
+frontend/src/components/LibraryTabContent.tsx    |    73 |   100 | PASS
+frontend/src/components/PlaybackControls.tsx     |    94 |   100 | PASS
+frontend/src/components/PlayerBar.tsx            |    77 |   100 | PASS
+frontend/src/components/PlaylistHeader.tsx       |    88 |   100 | PASS
+frontend/src/components/PlaylistTrackActions.tsx |    46 |   100 | PASS
+frontend/src/components/QueueDrawer.tsx          |    85 |   100 | PASS
+frontend/src/components/SearchFilters.tsx        |    75 |   100 | PASS
+frontend/src/components/SearchHistoryList.tsx    |    74 |   100 | PASS
+frontend/src/components/ShelfCarousel.tsx        |    31 |   100 | PASS
+frontend/src/components/Sidebar.tsx              |    45 |   100 | PASS
+frontend/src/components/StateViews.tsx           |    74 |   100 | PASS
+frontend/src/components/TopBar.tsx               |    56 |   100 | PASS
+frontend/src/components/TrackCard.tsx            |    67 |   100 | PASS
+frontend/src/components/TrackRow.tsx             |    76 |   100 | PASS
+frontend/src/components/VolumeBar.tsx            |    48 |   100 | PASS
+frontend/src/hooks/useAsyncResource.ts           |    44 |   100 | PASS
+frontend/src/hooks/useDebouncedValue.ts          |    12 |   100 | PASS
+frontend/src/hooks/useDualAudioEngine.ts         |   100 |   100 | PASS
+frontend/src/hooks/useJamDriftSync.ts            |    49 |   100 | PASS
+frontend/src/hooks/useJamRealtime.ts             |    74 |   100 | PASS
+frontend/src/hooks/usePlayerShortcuts.ts         |    40 |   100 | PASS
+frontend/src/main.tsx                            |    13 |   100 | PASS
+frontend/src/pages/AlbumPage.tsx                 |    62 |   100 | PASS
+frontend/src/pages/ArtistPage.tsx                |    93 |   100 | PASS
+frontend/src/pages/AuthPage.tsx                  |   100 |   100 | PASS
+frontend/src/pages/BrowsePage.tsx                |    90 |   100 | PASS
+frontend/src/pages/HomePage.tsx                  |    72 |   100 | PASS
+frontend/src/pages/JamLobbyPage.tsx              |    92 |   100 | PASS
+frontend/src/pages/JamRoomPage.tsx               |    99 |   100 | PASS
+frontend/src/pages/LibraryPage.tsx               |    82 |   100 | PASS
+frontend/src/pages/PlaylistPage.tsx              |   100 |   100 | PASS
+frontend/src/pages/ProfilePage.tsx               |    94 |   100 | PASS
+frontend/src/pages/SearchPage.tsx                |    98 |   100 | PASS
+frontend/src/services/apiClient.ts               |    54 |   100 | PASS
+frontend/src/services/discoveryApi.ts            |    76 |   100 | PASS
+frontend/src/services/jamApi.ts                  |    87 |   100 | PASS
+frontend/src/services/libraryApi.ts              |    89 |   100 | PASS
+frontend/src/services/playlistApi.ts             |    73 |   100 | PASS
+frontend/src/services/supabaseClient.ts          |    18 |   100 | PASS
+frontend/src/stores/authStore.ts                 |    58 |   100 | PASS
+frontend/src/stores/jamStore.ts                  |    53 |   100 | PASS
+frontend/src/stores/playerStore.ts               |    43 |   100 | PASS
+frontend/src/stores/queueStore.ts                |    72 |   100 | PASS
+frontend/src/types/auth.ts                       |    19 |   100 | PASS
+frontend/src/types/common.ts                     |    34 |   100 | PASS
+frontend/src/types/jam.ts                        |    47 |   100 | PASS
+frontend/src/types/player.ts                     |    18 |   100 | PASS
+frontend/src/types/playlist.ts                   |    52 |   100 | PASS
+frontend/src/types/track.ts                      |    58 |   100 | PASS
+frontend/src/vite-env.d.ts                       |     1 |   100 | PASS
+-------------------------------------------------------------------------
+Checked 129 file(s): 129 passed, 0 failed.
+------------------------------------------------------------------------
+[PASS] flake8 (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m flake8 --config D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.flake8 D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app
+(no output)
+------------------------------------------------------------------------
+[PASS] pylint (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m pylint --rcfile D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml --fail-under=9.0 D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\config.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\dependencies.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\exceptions.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\jwt_verifier.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\lockout.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\logging_config.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\middleware.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\provider_exceptions.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\rate_limiter.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\retry_helper.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\service_providers.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\core\url_validator.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\fp_models.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\fp_pipelines.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\jam_rbac.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\music_provider.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\playback_queue_adt.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\playlist_ops.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\provider_mapper.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\similarity_worker.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\stats_calculator.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\track_entity.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\domain\undo_redo_adt.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\main.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\catalog_queries.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\history_repository.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\jam_queue_repo.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\jam_room_repo.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\library_repository.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\playlist_repository.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\profile_repository.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\query_utils.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\search_history_repo.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\supabase_client.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\repositories\track_repository.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\discovery.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\health_auth_profile.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\jam_queue.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\jam_rooms.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\library.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\playlists.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\search.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\routers\wiring.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\common.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\discovery.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\jam.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\library.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\profile.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\search.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\schemas\track.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\__init__.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\audius_provider.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\catalog_facade.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\jam_handoff.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\jam_queue_service.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\jam_room_service.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\jamendo_provider.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\library_service.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\play_event_buffer.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\playlist_service.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\recommendation_service.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\resilient_provider.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\search_service.py D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app\services\seed_service.py
+************* Module backend.app.domain.jam_rbac
+backend\app\domain\jam_rbac.py:46:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module backend.app.domain.playlist_ops
+backend\app\domain\playlist_ops.py:39:4: C0415: Import outside toplevel (backend.app.domain.undo_redo_adt.PlaylistCommand) (import-outside-toplevel)
+************* Module backend.app.services.jam_room_service
+backend\app\services\jam_room_service.py:73:4: R0913: Too many arguments (6/5) (too-many-arguments)
+backend\app\services\jam_room_service.py:73:4: R0917: Too many positional arguments (6/5) (too-many-positional-arguments)
+
+------------------------------------------------------------------
+Your code has been rated at 9.98/10 (previous run: 9.98/10, +0.00)
+------------------------------------------------------------------------
+[PASS] mypy (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m mypy --config-file D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app
+Success: no issues found in 70 source files
+------------------------------------------------------------------------
+[PASS] bandit (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m bandit -c D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml -r D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\app -f txt
+Working... ---------------------------------------- 100% 0:00:00
+Run started:2026-12-20 12:02:17.657080+00:00
+
+Test results:
+	No issues identified.
+
+Code scanned:
+	Total lines of code: 4001
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 0
+Files skipped (0):
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	using config: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\pyproject.toml
+[main]	INFO	running on Python 3.15.2
+------------------------------------------------------------------------
+[PASS] unittest (exit_code=0)
+Command: D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Scripts\python.exe -m unittest discover -s D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\tests -v
+D:\_UNI\SC&D\PROJECT(SPOTIFY CLONE)\backend\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_create_join_playback_queue_and_reaction_flow (integration.test_jam_api.TestJamApi.test_create_join_playback_queue_and_reaction_flow)
+Full Jam Room lifecycle returns 201/200 and blocks listener play. ... ok
+test_invalid_room_code_rejected (integration.test_jam_api.TestJamApi.test_invalid_room_code_rejected)
+Room codes not matching ^[A-Z2-9]{8}$ return 422. ... ok
+test_beyond_threshold_triggers_resync (integration.test_jam_drift_math.TestJamDriftMath.test_beyond_threshold_triggers_resync)
+Drift > 0.4s triggers corrective seek. ... ok
+test_within_threshold_does_not_resync (integration.test_jam_drift_math.TestJamDriftMath.test_within_threshold_does_not_resync)
+Drift <= 0.4s avoids micro-seeks. ... ok
+test_likes_follows_play_event_and_stats_endpoints (integration.test_library_api.TestLibraryAndPlaylistsApi.test_likes_follows_play_event_and_stats_endpoints)
+Library likes, follows, play buffering, and stats respond 200. ... ok
+test_playlist_crud_and_undo_redo_endpoints (integration.test_library_api.TestLibraryAndPlaylistsApi.test_playlist_crud_and_undo_redo_endpoints)
+Create, reorder, undo, and redo return typed playlist payloads. ... ok
+test_sprint4_routes_require_verified_jwt (integration.test_library_api.TestLibraryAndPlaylistsApi.test_sprint4_routes_require_verified_jwt)
+Unauthenticated requests to playlists/library/stats return 401. ... ok
+test_auth_lockout_endpoints_block_after_five_failures (integration.test_profile_api.TestProfileAndAuthApi.test_auth_lockout_endpoints_block_after_five_failures)
+Five failed logins lock subsequent /auth/precheck with 429. ... ok
+test_get_profile_forwards_caller_jwt_never_service_role (integration.test_profile_api.TestProfileAndAuthApi.test_get_profile_forwards_caller_jwt_never_service_role)
+GET /api/v1/profile calls factory.for_user(raw_jwt) only. ... ok
+test_patch_profile_rejects_extra_user_id_and_bad_avatar_url (integration.test_profile_api.TestProfileAndAuthApi.test_patch_profile_rejects_extra_user_id_and_bad_avatar_url)
+Client-supplied user_id or non-allowlisted avatar_url fails 422. ... ok
+test_patch_profile_updates_with_allowlisted_avatar (integration.test_profile_api.TestProfileAndAuthApi.test_patch_profile_updates_with_allowlisted_avatar)
+Valid PATCH /api/v1/profile updates via user-scoped RLS client. ... ok
+test_profile_requires_bearer_token (integration.test_profile_api.TestProfileAndAuthApi.test_profile_requires_bearer_token)
+Unauthenticated GET /api/v1/profile returns 401 + sec headers. ... ok
+test_library_and_history_repos_bind_caller_jwt (integration.test_rls_isolation.TestRlsIsolation.test_library_and_history_repos_bind_caller_jwt)
+Likes, follows, and play history always use caller JWT. ... ok
+test_playlist_repo_isolates_callers_via_for_user (integration.test_rls_isolation.TestRlsIsolation.test_playlist_repo_isolates_callers_via_for_user)
+list_mine routes User A and User B to their own JWT clients. ... ok
+test_inherits_music_provider_and_builds_canonical_stream_url (unit.test_audius_provider.TestAudiusProvider.test_inherits_music_provider_and_builds_canonical_stream_url)
+AudiusProvider is a MusicProvider with canonical stream URLs. ... ok
+test_rejects_redirects_and_maps_timeouts_to_provider_errors (unit.test_audius_provider.TestAudiusProvider.test_rejects_redirects_and_maps_timeouts_to_provider_errors)
+3xx redirect and httpx timeouts raise domain provider errors. ... ok
+test_search_parses_valid_tracks_and_coerces_bad_artwork (unit.test_audius_provider.TestAudiusProvider.test_search_parses_valid_tracks_and_coerces_bad_artwork)
+Unsafe artwork coerces to None; gated/too-long tracks skipped. ... ok
+test_jwks_client_is_cached_across_verifier_instances (unit.test_auth_jwt.TestJwtVerifier.test_jwks_client_is_cached_across_verifier_instances)
+Per-request JwtVerifier instances share cached PyJWKClient. ... ok
+test_rejects_expired_wrong_aud_wrong_iss_and_tampered_tokens (unit.test_auth_jwt.TestJwtVerifier.test_rejects_expired_wrong_aud_wrong_iss_and_tampered_tokens)
+Invalid signature, expired exp, bad aud/iss, and alg=none fail. ... ok
+test_verify_valid_hs256_fallback_token (unit.test_auth_jwt.TestJwtVerifier.test_verify_valid_hs256_fallback_token)
+Valid legacy HS256 token resolves via SUPABASE_JWT_SECRET. ... ok
+test_verify_valid_rs256_jwks_token (unit.test_auth_jwt.TestJwtVerifier.test_verify_valid_rs256_jwks_token)
+Valid asymmetric RS256 token resolves via mocked PyJWKClient. ... ok
+test_artist_and_album_pages_aggregate_metrics (unit.test_discovery_facade.TestCatalogFacade.test_artist_and_album_pages_aggregate_metrics)
+Pages rank tracks and reduce plays/minutes; unknown is 404. ... ok
+test_browse_filters_mood_and_falls_back_to_live (unit.test_discovery_facade.TestCatalogFacade.test_browse_filters_mood_and_falls_back_to_live)
+Mood filters apply; empty cache falls back to live trending. ... ok
+test_home_shelves_build_all_four_shelves (unit.test_discovery_facade.TestCatalogFacade.test_home_shelves_build_all_four_shelves)
+Trending, genres, recent, and recommended shelves populate. ... ok
+test_home_shelves_handle_empty_history (unit.test_discovery_facade.TestCatalogFacade.test_home_shelves_handle_empty_history)
+No listening history yields empty recent and recommended. ... ok
+test_similar_tracks_exclude_seed_and_prefer_genre (unit.test_discovery_facade.TestCatalogFacade.test_similar_tracks_exclude_seed_and_prefer_genre)
+Similar tracks share genre/artist and never include the seed. ... ok
+test_discovery_endpoints_contract (unit.test_discovery_router.TestDiscoveryRouters.test_discovery_endpoints_contract)
+Home, browse, artist, album, similar return typed payloads. ... ok
+test_lazy_cache_validates_payload (unit.test_discovery_router.TestDiscoveryRouters.test_lazy_cache_validates_payload)
+Lazy cache rejects extras, bad providers, and insecure URLs. ... ok
+test_live_search_is_rate_limited (unit.test_discovery_router.TestDiscoveryRouters.test_live_search_is_rate_limited)
+The 31st search within a minute returns 429 + Retry-After. ... ok
+test_not_found_maps_to_404_and_openapi_registers_routes (unit.test_discovery_router.TestDiscoveryRouters.test_not_found_maps_to_404_and_openapi_registers_routes)
+Facade NotFoundError becomes 404; OpenAPI lists new routes. ... ok
+test_routes_require_verified_jwt (unit.test_discovery_router.TestDiscoveryRouters.test_routes_require_verified_jwt)
+Every user-scoped route answers 401 without a Bearer token. ... ok
+test_search_history_crud_scoped_to_caller (unit.test_discovery_router.TestDiscoveryRouters.test_search_history_crud_scoped_to_caller)
+History list/delete/clear forward the JWT and token user id. ... ok
+test_search_returns_dto_and_passes_user_and_spec (unit.test_discovery_router.TestDiscoveryRouters.test_search_returns_dto_and_passes_user_and_spec)
+Valid search delegates with the verified user and FilterSpec. ... ok
+test_search_validates_strict_query_bounds (unit.test_discovery_router.TestDiscoveryRouters.test_search_validates_strict_query_bounds)
+Unknown, empty, or oversized query params fail with 422. ... ok
+test_configure_logging_is_idempotent (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_configure_logging_is_idempotent)
+Calling configure_logging twice does not duplicate handlers. ... ok
+test_exception_chaining_preserves_cause (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_exception_chaining_preserves_cause)
+Explicit raise ... from exc preserves __cause__. ... ok
+test_exception_status_codes_and_inheritance (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_exception_status_codes_and_inheritance)
+All subclasses inherit SpotifyAppError with exact HTTP statuses. ... ok
+test_redacting_formatter_masks_tokens_jwts_and_keys (unit.test_exceptions_and_logging.TestExceptionsAndLogging.test_redacting_formatter_masks_tokens_jwts_and_keys)
+Bearer tokens, raw JWTs, passwords, and API keys are masked. ... ok
+test_value_objects_are_frozen (unit.test_fp_pipelines.TestFpModels.test_value_objects_are_frozen)
+Mutating any frozen dataclass raises FrozenInstanceError. ... ok
+test_apply_filters_is_pure_and_combines_constraints (unit.test_fp_pipelines.TestFpPipelines.test_apply_filters_is_pure_and_combines_constraints)
+Filters never mutate input and AND all active constraints. ... ok
+test_compute_metrics_uses_reduce_aggregation (unit.test_fp_pipelines.TestFpPipelines.test_compute_metrics_uses_reduce_aggregation)
+Totals and top genre/artist tallies aggregate immutably. ... ok
+test_dedup_and_rank_do_not_mutate_inputs (unit.test_fp_pipelines.TestFpPipelines.test_dedup_and_rank_do_not_mutate_inputs)
+Dedup keeps first-seen order; rank sorts by popularity desc. ... ok
+test_function_and_predicate_composition (unit.test_fp_pipelines.TestFpPipelines.test_function_and_predicate_composition)
+compose chains left-to-right; predicates AND together. ... ok
+test_iter_track_chunks_is_lazy_generator (unit.test_fp_pipelines.TestFpPipelines.test_iter_track_chunks_is_lazy_generator)
+Chunking yields tuples lazily and rejects invalid sizes. ... ok
+test_health_endpoints_return_200_and_security_headers (unit.test_health_and_config.TestHealthAndConfig.test_health_endpoints_return_200_and_security_headers)
+Both /health and /api/v1/health return 200 with security headers. ... ok
+test_settings_filters_wildcard_origin_and_builds_urls (unit.test_health_and_config.TestHealthAndConfig.test_settings_filters_wildcard_origin_and_builds_urls)
+Wildcard origins are dropped and issuer/JWKS URLs normalize. ... ok
+test_strict_schema_forbids_extra_fields (unit.test_health_and_config.TestHealthAndConfig.test_strict_schema_forbids_extra_fields)
+StrictSchema rejects unknown keys and strips whitespace. ... ok
+test_guest_queue_blocked_when_disabled (unit.test_jam_queue_service.TestJamQueueService.test_guest_queue_blocked_when_disabled)
+Listeners receive 403 when allow_guest_queue is False. ... ok
+test_vote_toggle_and_sort_order (unit.test_jam_queue_service.TestJamQueueService.test_vote_toggle_and_sort_order)
+Upvote prevents duplicate voters and sorts votes DESC, pos ASC. ... ok
+test_host_only_management_permissions (unit.test_jam_rbac.TestJamRbac.test_host_only_management_permissions)
+Only HOST can change roles, kick members, or toggle queue. ... ok
+test_playback_permissions_by_role (unit.test_jam_rbac.TestJamRbac.test_playback_permissions_by_role)
+HOST and CO_HOST can control playback; LISTENER gets 403. ... ok
+test_queue_add_respects_allow_guest_queue (unit.test_jam_rbac.TestJamRbac.test_queue_add_respects_allow_guest_queue)
+Listeners can enqueue only when allow_guest_queue is True. ... ok
+test_room_code_generator_format_and_entropy (unit.test_jam_rbac.TestJamRbac.test_room_code_generator_format_and_entropy)
+Generated room codes match ^[A-Z2-9]{8}$ and are distinct. ... ok
+test_sync_snapshot_expected_position (unit.test_jam_rbac.TestJamRbac.test_sync_snapshot_expected_position)
+Playing snapshot advances by elapsed seconds; paused stays flat. ... ok
+test_create_join_and_playback_rbac (unit.test_jam_room_service.TestJamRoomService.test_create_join_and_playback_rbac)
+Host creates room; listener joins and cannot mutate playback. ... ok
+test_host_handoff_prefers_co_host_then_deactivates_empty (unit.test_jam_room_service.TestJamRoomService.test_host_handoff_prefers_co_host_then_deactivates_empty)
+Host leave promotes co_host; last member leaving closes room. ... ok
+test_maps_envelope_error_and_timeout_to_provider_errors (unit.test_jamendo_provider.TestJamendoProvider.test_maps_envelope_error_and_timeout_to_provider_errors)
+Jamendo failed status or timeout raises External/Timeout error. ... ok
+test_parses_valid_jamendo_mp32_results (unit.test_jamendo_provider.TestJamendoProvider.test_parses_valid_jamendo_mp32_results)
+Valid Jamendo v3 payload maps stream, artwork, tags, and ms. ... ok
+test_unset_client_id_degrades_gracefully_with_warning (unit.test_jamendo_provider.TestJamendoProvider.test_unset_client_id_degrades_gracefully_with_warning)
+Empty JAMENDO_CLIENT_ID logs warning and returns [] without HTTP. ... ok
+test_build_key_normalizes_email_and_ip (unit.test_lockout.TestLoginLockoutTracker.test_build_key_normalizes_email_and_ip)
+Key normalizes email case and trims whitespace. ... ok
+test_locks_after_five_failures_and_expires_after_15_min (unit.test_lockout.TestLoginLockoutTracker.test_locks_after_five_failures_and_expires_after_15_min)
+Fifth consecutive failure locks key for 900 seconds. ... ok
+test_reset_clears_lockout_and_isolates_other_keys (unit.test_lockout.TestLoginLockoutTracker.test_reset_clears_lockout_and_isolates_other_keys)
+Reset clears failure state; distinct keys stay independent. ... ok
+test_clear_and_empty_dequeue_raises_validation_error (unit.test_playback_queue_adt.TestPlaybackQueueADT.test_clear_and_empty_dequeue_raises_validation_error)
+clear empties queue; dequeuing an empty queue raises error. ... ok
+test_enqueue_next_and_immutable_snapshot (unit.test_playback_queue_adt.TestPlaybackQueueADT.test_enqueue_next_and_immutable_snapshot)
+enqueue_next inserts at head; snapshot returns an immutable tuple. ... ok
+test_fifo_enqueue_dequeue_and_observers (unit.test_playback_queue_adt.TestPlaybackQueueADT.test_fifo_enqueue_dequeue_and_observers)
+enqueue/dequeue follow strict FIFO; observers do not mutate. ... ok
+test_remove_at_and_bounds_validation (unit.test_playback_queue_adt.TestPlaybackQueueADT.test_remove_at_and_bounds_validation)
+remove_at removes by index and rejects out-of-range indices. ... ok
+test_invalid_reorder_bounds_raise_validation_error (unit.test_playlist_service.TestPlaylistService.test_invalid_reorder_bounds_raise_validation_error)
+Out-of-range reorder indices fail before touching DB. ... ok
+test_non_owner_mutation_raises_authorization_error (unit.test_playlist_service.TestPlaylistService.test_non_owner_mutation_raises_authorization_error)
+A caller who does not own the playlist cannot mutate it. ... ok
+test_reorder_undo_and_redo_persist_contiguous_order (unit.test_playlist_service.TestPlaylistService.test_reorder_undo_and_redo_persist_contiguous_order)
+Reorder moves track cleanly; undo restores and redo reapplies. ... ok
+test_allows_within_limit_and_blocks_at_threshold (unit.test_rate_limiter.TestRateLimiter.test_allows_within_limit_and_blocks_at_threshold)
+Requests up to limit succeed; next raises RateLimitError 429. ... ok
+test_thread_safety_under_concurrent_workers (unit.test_rate_limiter.TestRateLimiter.test_thread_safety_under_concurrent_workers)
+Exactly N requests pass under concurrent ThreadPoolExecutor load. ... ok
+test_window_expiration_and_key_isolation (unit.test_rate_limiter.TestRateLimiter.test_window_expiration_and_key_isolation)
+Expired window allows new requests; keys are isolated. ... ok
+test_execute_with_retry_handles_transient_errors_and_backoff (unit.test_resilient_provider.TestResilientProviderAndRetry.test_execute_with_retry_handles_transient_errors_and_backoff)
+Retries Timeout, ConnectError, HTTPStatusError, JSONDecodeError. ... ok
+test_failover_from_audius_to_jamendo_after_three_retries (unit.test_resilient_provider.TestResilientProviderAndRetry.test_failover_from_audius_to_jamendo_after_three_retries)
+Primary failing 3x fails over cleanly to Jamendo fallback. ... 2026-12-20 17:02:19,693 WARNING spotify_clone Primary provider audius failed: Upstream provider timed out after 3 attempts.; attempting failover.
+ok
+test_returns_degraded_fallback_when_all_providers_fail (unit.test_resilient_provider.TestResilientProviderAndRetry.test_returns_degraded_fallback_when_all_providers_fail)
+All providers failing returns ([], 'degraded') without crashing. ... 2026-12-20 17:02:19,694 WARNING spotify_clone Primary provider audius failed: Upstream provider failed after 3 attempts.; attempting failover.
+2026-12-20 17:02:19,694 WARNING spotify_clone Fallback provider jamendo failed: Upstream provider timed out after 3 attempts.; returning degraded cache.
+ok
+test_delete_entry_and_clear_all (unit.test_search_history_repo.TestSearchHistoryRepository.test_delete_entry_and_clear_all)
+Single delete 404s when RLS hides the row; clear is user-keyed. ... ok
+test_list_recent_uses_user_client_and_caps_limit (unit.test_search_history_repo.TestSearchHistoryRepository.test_list_recent_uses_user_client_and_caps_limit)
+list_recent forwards the caller JWT and bounds the page size. ... ok
+test_record_rejects_empty_and_overlong_queries (unit.test_search_history_repo.TestSearchHistoryRepository.test_record_rejects_empty_and_overlong_queries)
+Invalid queries fail before any database access. ... ok
+test_record_trims_dedups_and_inserts (unit.test_search_history_repo.TestSearchHistoryRepository.test_record_trims_dedups_and_inserts)
+Queries are trimmed; older duplicates are removed first. ... ok
+test_all_providers_down_degrades_to_cache (unit.test_search_service.TestSearchService.test_all_providers_down_degrades_to_cache)
+Provider outage returns cached rows flagged as degraded. ... ok
+test_cache_hit_skips_live_provider (unit.test_search_service.TestSearchService.test_cache_hit_skips_live_provider)
+Enough cached rows avoid any external provider call. ... ok
+test_lazy_cache_canonicalizes_and_never_overwrites (unit.test_search_service.TestSearchService.test_lazy_cache_canonicalizes_and_never_overwrites)
+Audius stream URLs are rebuilt; upsert ignores duplicates. ... ok
+test_lazy_cache_rejects_non_entities (unit.test_search_service.TestSearchService.test_lazy_cache_rejects_non_entities)
+Only validated TrackEntity objects may reach the admin upsert. ... ok
+test_lazy_cache_uses_admin_only_inside_repository (unit.test_search_service.TestSearchService.test_lazy_cache_uses_admin_only_inside_repository)
+Real repository forwards ignore_duplicates via admin client. ... ok
+test_live_merge_dedups_ranks_and_filters (unit.test_search_service.TestSearchService.test_live_merge_dedups_ranks_and_filters)
+Live results merge with cache, dedup, filter, and rank. ... ok
+test_sanitize_filter_strips_postgrest_metacharacters (unit.test_search_service.TestSearchService.test_sanitize_filter_strips_postgrest_metacharacters)
+Filter-injection characters never survive sanitization. ... ok
+test_validation_and_history_failure_isolation (unit.test_search_service.TestSearchService.test_validation_and_history_failure_isolation)
+Blank queries fail; history outages never break search. ... 2026-12-20 17:02:19,703 WARNING spotify_clone Search history skipped: down
+ok
+test_checkpoint_recovers_after_mid_run_failure_without_dups (unit.test_seed_checkpoint.TestConcurrentCheckpointedSeeder.test_checkpoint_recovers_after_mid_run_failure_without_dups)
+Simulated failure saves completed genres; resume finishes rest. ... ok
+test_corrupted_checkpoint_count_raises_checkpoint_error (unit.test_seed_checkpoint.TestConcurrentCheckpointedSeeder.test_corrupted_checkpoint_count_raises_checkpoint_error)
+Corrupted non-integer count raises CheckpointError cleanly. ... ok
+test_dry_run_uses_named_seed_workers_and_skips_writes (unit.test_seed_checkpoint.TestConcurrentCheckpointedSeeder.test_dry_run_uses_named_seed_workers_and_skips_writes)
+--dry-run runs on SeedWorker threads without DB/checkpoint write. ... ok
+test_inline_ranking_limits_and_edge_catalogs (unit.test_similarity_mp.TestRecommendationService.test_inline_ranking_limits_and_edge_catalogs)
+Best match first, zero scores dropped, empty/single handled. ... ok
+test_small_batches_skip_process_pool (unit.test_similarity_mp.TestRecommendationService.test_small_batches_skip_process_pool)
+Below the threshold no spawn context is ever created. ... ok
+test_spawn_pool_matches_inline_and_cleans_up (unit.test_similarity_mp.TestRecommendationService.test_spawn_pool_matches_inline_and_cleans_up)
+Forced multiprocessing equals inline output; no leaked workers. ... ok
+test_empty_inputs_and_pickle_round_trip (unit.test_similarity_mp.TestSimilarityWorker.test_empty_inputs_and_pickle_round_trip)
+Empty target/candidates are safe; worker is top-level picklable. ... ok
+test_scores_are_deterministic_cosine (unit.test_similarity_mp.TestSimilarityWorker.test_scores_are_deterministic_cosine)
+Matching genre+artist outranks genre-only; unrelated is zero. ... ok
+test_compute_listening_stats_handles_empty_input (unit.test_stats_and_buffer.TestStatsAndPlayEventBuffer.test_compute_listening_stats_handles_empty_input)
+Empty play history yields zeroed TrackMetrics. ... ok
+test_compute_listening_stats_pure_and_accurate (unit.test_stats_and_buffer.TestStatsAndPlayEventBuffer.test_compute_listening_stats_pure_and_accurate)
+Totals, minutes, and top genres/artists reduce without mutation. ... ok
+test_concurrent_enqueue_and_flush_loses_zero_events (unit.test_stats_and_buffer.TestStatsAndPlayEventBuffer.test_concurrent_enqueue_and_flush_loses_zero_events)
+10 concurrent producer threads flush all events with zero loss. ... ok
+test_artwork_url_validator_coerces_unsafe_urls_to_none (unit.test_track_entity.TestTrackEntityAndArtworkValidator.test_artwork_url_validator_coerces_unsafe_urls_to_none)
+Public HTTPS content-node art passes; SSRF/IP/HTTP -> None. ... ok
+test_equality_hashing_and_deduplication (unit.test_track_entity.TestTrackEntityAndArtworkValidator.test_equality_hashing_and_deduplication)
+Equal (provider, provider_track_id) deduplicate in sets. ... ok
+test_ordering_str_and_round_trip_serialization (unit.test_track_entity.TestTrackEntityAndArtworkValidator.test_ordering_str_and_round_trip_serialization)
+__lt__ compares (play_count, title); to/from_record round-trips. ... ok
+test_validation_rejects_invalid_track_fields (unit.test_track_entity.TestTrackEntityAndArtworkValidator.test_validation_rejects_invalid_track_fields)
+Invalid provider, duration, or non-HTTPS stream fails. ... ok
+test_read_queries_use_user_or_anon_never_service_role (unit.test_track_repository.TestTrackRepository.test_read_queries_use_user_or_anon_never_service_role)
+list_trending and search_cached forward user JWT or anon client. ... ok
+test_upsert_rejects_unallowlisted_stream_url (unit.test_track_repository.TestTrackRepository.test_upsert_rejects_unallowlisted_stream_url)
+SSRF validation rejects non-allowlisted stream URLs before write. ... ok
+test_upsert_uses_admin_client_dedups_and_uses_on_conflict (unit.test_track_repository.TestTrackRepository.test_upsert_uses_admin_client_dedups_and_uses_on_conflict)
+Batch upsert deduplicates tracks and isolates for_catalog_admin. ... ok
+test_command_is_frozen_immutable (unit.test_undo_redo_adt.TestPlaylistUndoRedoADT.test_command_is_frozen_immutable)
+PlaylistCommand value objects cannot be mutated in place. ... ok
+test_empty_undo_and_redo_raise_validation_error (unit.test_undo_redo_adt.TestPlaylistUndoRedoADT.test_empty_undo_and_redo_raise_validation_error)
+Empty stack operations fail explicitly with ValidationError. ... ok
+test_max_depth_bound_evicts_oldest_command (unit.test_undo_redo_adt.TestPlaylistUndoRedoADT.test_max_depth_bound_evicts_oldest_command)
+Undo stack never exceeds max_depth. ... ok
+test_record_undo_redo_and_redo_clear_on_new_edit (unit.test_undo_redo_adt.TestPlaylistUndoRedoADT.test_record_undo_redo_and_redo_clear_on_new_edit)
+Undo/redo transfer commands; recording a new edit clears redo. ... ok
+test_accepts_allowlisted_https_urls (unit.test_url_validator.TestUrlValidator.test_accepts_allowlisted_https_urls)
+Allowlisted Audius, Jamendo, and Supabase HTTPS URLs pass. ... ok
+test_rejects_non_https_and_malformed_urls (unit.test_url_validator.TestUrlValidator.test_rejects_non_https_and_malformed_urls)
+HTTP, file, javascript, empty, userinfo, and custom ports fail. ... ok
+test_rejects_private_loopback_and_metadata_ips (unit.test_url_validator.TestUrlValidator.test_rejects_private_loopback_and_metadata_ips)
+Private, loopback, link-local, and localhost hosts are blocked. ... ok
+
+----------------------------------------------------------------------
+Ran 112 tests in 0.849s
+
+OK
+------------------------------------------------------------------------
+[PASS] frontend_typecheck (exit_code=0)
+Command: C:\Program Files\nodejs\npm.CMD run typecheck
+
+> spotify-web-clone-frontend@0.0.0 typecheck
+> node ./node_modules/typescript/bin/tsc --noEmit
+------------------------------------------------------------------------
+[PASS] frontend_lint (exit_code=0)
+Command: C:\Program Files\nodejs\npm.CMD run lint
+
+> spotify-web-clone-frontend@0.0.0 lint
+> node ./node_modules/eslint/bin/eslint.js src
+------------------------------------------------------------------------

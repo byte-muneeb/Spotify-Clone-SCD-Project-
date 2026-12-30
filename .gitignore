@@ -1,0 +1,43 @@
+# Python
+.venv/
+backend/.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Node / Frontend / Vite
+node_modules/
+.vite/
+frontend/dist/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Keep empty tracked directories
+!.gitkeep
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Tool Runtime Checkpoints & Local Reference Assets
+.seed_checkpoint.json
+tools/.seed_checkpoint.json
+tools/*.tmp
+Microsoft/
+Screenshots from pixlpin for reference of spotify/
+*.zip

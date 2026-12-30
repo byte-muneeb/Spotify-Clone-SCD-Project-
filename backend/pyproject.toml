@@ -1,0 +1,38 @@
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+explicit_package_bases = true
+namespace_packages = true
+
+[tool.pylint.main]
+py-version = "3.11"
+source-roots = ["."]
+fail-under = 9.0
+ignore-paths = [".*\\.venv.*", ".*__pycache__.*"]
+
+[tool.pylint.format]
+max-line-length = 79
+
+[tool.pylint.design]
+max-attributes = 8
+
+[tool.pylint.basic]
+good-names = ["i", "j", "k", "ex", "id", "db", "pk", "fn", "ok", "_"]
+
+[tool.pylint."messages control"]
+enable = [
+    "missing-module-docstring",
+    "missing-class-docstring",
+    "missing-function-docstring",
+]
+
+[tool.bandit]
+targets = ["app"]
+skips = []
+exclude_dirs = [".venv", "venv", "tests"]
